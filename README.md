@@ -48,6 +48,7 @@ The dataset is available in the `Dataset` folder of this repository.
 
 ![India Aviation Analytics Dashboard](Screenshot%202026-12-01%20233841.png)
 
+[View Dashboard Screenshot](https://github.com/mallikarjun-reddy-13/india-aviation-analytics-dashboard/blob/main/Screenshot%202026-12-01%20233841.png)
 ## 💡 Expected Outcomes
 
 - Understand aviation industry trends.

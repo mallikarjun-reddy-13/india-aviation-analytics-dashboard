@@ -46,7 +46,7 @@ The dataset is available in the `Dataset` folder of this repository.
 
 ## 📊 Dashboard Preview
 
-![India Aviation Analytics Dashboard](Dashboard/dashboard_screenshot.png)
+![India Aviation Analytics Dashboard](Screenshot%202026-12-01%20233841.png)
 
 ## 💡 Expected Outcomes
 
